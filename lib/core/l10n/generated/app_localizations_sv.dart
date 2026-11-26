@@ -1251,7 +1251,61 @@ class AppLocalizationsSv extends AppLocalizations {
   String get verifiedCustomerLabel => 'Verifierad kund';
 
   @override
-  String get landingNavAbout => 'Om oss';
+  String get landingMissionTitle => 'Mission';
+
+  @override
+  String get landingApplicationTitle => 'Så fungerar det';
+
+  @override
+  String get landingMissionBody =>
+      'Matproduktion blir allt mindre lönsam för producenterna, eftersom mellanhänder och stora detaljhandelskedjor tar en betydande del av vinsterna. Genom att sälja direkt till konsumenterna kan livsmedelsproducenter öka sin lönsamhet, återta kontrollen över prissättningen och stärka sin ställning på marknaden.\n\nMed FRSH nearbys digitala marknadsplattform får livsmedelsproducenter möjlighet att utveckla sin verksamhet, nå nya kunder och ta kontroll över sin framtid.';
+
+  @override
+  String get landingApplicationBody =>
+      'Upptäck hur FRSH Nearby för samman producenter och kunder, från att dela produkter till att hantera beställningar.';
+
+  @override
+  String get landingNavSupport => 'Support';
+
+  @override
+  String get supportTitle => 'Teknisk support';
+
+  @override
+  String get supportIntro =>
+      'Behöver du hjälp med FRSH Nearby? Börja med tipsen nedan eller kontakta oss om ett tekniskt problem.';
+
+  @override
+  String get supportTroubleshootTitle => 'Snabb felsökning';
+
+  @override
+  String get supportTroubleshootBody =>
+      'Uppdatera sidan om något inte laddas. Om problemet fortsätter, prova en uppdaterad webbläsare och kontrollera din internetanslutning.';
+
+  @override
+  String get supportReportTitle => 'Rapportera ett tekniskt problem';
+
+  @override
+  String get supportReportBody =>
+      'Berätta vad du försökte göra, vad som hände och hur problemet kan återskapas. Ange webbläsare, enhet och eventuella felmeddelanden. Skicka inte lösenord eller betalningsuppgifter.';
+
+  @override
+  String get supportContactTitle => 'Kontakta supporten';
+
+  @override
+  String get supportContactBody =>
+      'Mejla info@frshnearby.com om du behöver hjälp med webbplatsen eller applikationen.';
+
+  @override
+  String get supportEmailAction => 'Mejla supporten';
+
+  @override
+  String get supportBackHome => 'Tillbaka till startsidan';
+
+  @override
+  String get supportEmailSubject => 'FRSH Nearby teknisk support';
+
+  @override
+  String get landingNavAbout => 'Vår historia';
 
   @override
   String get landingNavInterested => 'Intresserad?';
@@ -1282,7 +1336,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get landingMapCaption => 'Byggt för närproducerad mat i hela Europa';
 
   @override
-  String get landingAboutTitle => 'Om oss';
+  String get landingAboutTitle => 'Vår historia';
 
   @override
   String get landingAboutBody =>
@@ -1407,15 +1461,6 @@ class AppLocalizationsSv extends AppLocalizations {
   String get landingFooterTagline => 'Hitta dina närproducenter';
 
   @override
-  String get landingFooterPrivacy => 'Integritetspolicy';
-
-  @override
-  String get landingFooterTerms => 'Användarvillkor';
-
-  @override
-  String get landingFooterSupport => 'Support';
-
-  @override
   String get landingFooterCopyright => '© 2026 FRSH nearby';
 
   @override
@@ -1434,4 +1479,18 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get landingFormPhoneLabel => 'Telefonnummer (valfritt)';
+
+  @override
+  String get supportPrivacyTitle => 'Integritetspolicy';
+
+  @override
+  String get supportPrivacyBody =>
+      'Läs hur FRSH Nearby samlar in, använder och skyddar dina personuppgifter.';
+
+  @override
+  String get supportTermsTitle => 'Användarvillkor';
+
+  @override
+  String get supportTermsBody =>
+      'Läs villkoren som gäller när du använder FRSH Nearby.';
 }

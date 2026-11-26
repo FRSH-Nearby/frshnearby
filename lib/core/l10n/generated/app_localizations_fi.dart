@@ -1255,7 +1255,61 @@ class AppLocalizationsFi extends AppLocalizations {
   String get verifiedCustomerLabel => 'Vahvistettu asiakas';
 
   @override
-  String get landingNavAbout => 'Meistä';
+  String get landingMissionTitle => 'Missio';
+
+  @override
+  String get landingApplicationTitle => 'Näin se toimii';
+
+  @override
+  String get landingMissionBody =>
+      'Ruuantuotannon kannattavuus heikkenee jatkuvasti. Suurilla vähittäistavaraketjuilla on niin paljon neuvotteluvoimaa, että he painavat hintoja alas, samalla kun ne saavat merkittävän osan voitoista. Valitsemalla suoramyynnin lähituottajat voivat parantaa taloudellista asemaansa ja vahvistaa asemaansa suuria välikasiä vastaan.\n\nFRSH nearbyn avulla tuottajat voivat keskittää tilaukset yhteen sovellukseen, pitää kirjaa tilauksista, saada kuitit ja kirjanpitomateriaalin ja saada lisää näkyvyyttä.';
+
+  @override
+  String get landingApplicationBody =>
+      'Tutustu siihen, miten FRSH Nearby yhdistää tuottajat ja asiakkaat tuotteiden jakamisesta tilausten hallintaan.';
+
+  @override
+  String get landingNavSupport => 'Tuki';
+
+  @override
+  String get supportTitle => 'Tekninen tuki';
+
+  @override
+  String get supportIntro =>
+      'Tarvitsetko apua FRSH Nearbyn käytössä? Kokeile alla olevia vinkkejä tai ota yhteyttä teknisessä ongelmassa.';
+
+  @override
+  String get supportTroubleshootTitle => 'Nopeat vianmääritysvinkit';
+
+  @override
+  String get supportTroubleshootBody =>
+      'Päivitä sivu, jos jokin ei lataudu. Jos ongelma jatkuu, kokeile päivitettyä selainta ja tarkista internetyhteytesi.';
+
+  @override
+  String get supportReportTitle => 'Ilmoita teknisestä ongelmasta';
+
+  @override
+  String get supportReportBody =>
+      'Kerro, mitä yritit tehdä, mitä tapahtui ja miten ongelma toistuu. Mainitse selaimesi, laitteesi ja mahdollinen virheilmoitus. Älä lähetä salasanoja tai maksutietoja.';
+
+  @override
+  String get supportContactTitle => 'Ota yhteyttä tukeen';
+
+  @override
+  String get supportContactBody =>
+      'Lähetä sähköpostia osoitteeseen info@frshnearby.com, jos tarvitset apua verkkosivuston tai sovelluksen kanssa.';
+
+  @override
+  String get supportEmailAction => 'Lähetä sähköpostia';
+
+  @override
+  String get supportBackHome => 'Takaisin etusivulle';
+
+  @override
+  String get supportEmailSubject => 'FRSH Nearby – tekninen tuki';
+
+  @override
+  String get landingNavAbout => 'Tarinamme';
 
   @override
   String get landingNavInterested => 'Kiinnostuitko?';
@@ -1287,7 +1341,7 @@ class AppLocalizationsFi extends AppLocalizations {
       'Rakennettu lähiruoalle kaikkialla Euroopassa';
 
   @override
-  String get landingAboutTitle => 'Meistä';
+  String get landingAboutTitle => 'Tarinamme';
 
   @override
   String get landingAboutBody =>
@@ -1412,15 +1466,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String get landingFooterTagline => 'Löydä lähituottajasi';
 
   @override
-  String get landingFooterPrivacy => 'Tietosuojaseloste';
-
-  @override
-  String get landingFooterTerms => 'Käyttöehdot';
-
-  @override
-  String get landingFooterSupport => 'Tuki';
-
-  @override
   String get landingFooterCopyright => '© 2026 FRSH nearby';
 
   @override
@@ -1439,4 +1484,17 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get landingFormPhoneLabel => 'Puhelinnumero (valinnainen)';
+
+  @override
+  String get supportPrivacyTitle => 'Tietosuojakäytäntö';
+
+  @override
+  String get supportPrivacyBody =>
+      'Lue, miten FRSH Nearby kerää, käyttää ja suojaa henkilötietojasi.';
+
+  @override
+  String get supportTermsTitle => 'Käyttöehdot';
+
+  @override
+  String get supportTermsBody => 'Lue FRSH Nearbyn käyttöä koskevat ehdot.';
 }
