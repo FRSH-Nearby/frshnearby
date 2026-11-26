@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FRSH Nearby</title>
+  <style>body{font:16px/1.6 system-ui,sans-serif;text-align:center;padding:60px 20px;color:#1b2a20}a{color:#2f6b3f}</style>
+  <script>
+    // Permalinks such as https://frshnearby.com/app/farm/<id> have no page of
+    // their own (GitHub Pages is static), so they land here and are forwarded
+    // to the web app. A phone that has the app never gets this far: it opens
+    // the app straight from the link. To host the app under /app/ itself
+    // later, only APP below needs to change; printed QR codes keep working.
+    (function () {
+      var APP = 'https://frsh-nearby.github.io/frshnearbyapp/';
+      var farm = location.pathname.match(/^\/app\/farm\/([^\/?#]+)/);
+      if (farm) {
+        location.replace(APP + '#/farm/' + farm[1]);
+      } else if (/^\/app(\/|$)/.test(location.pathname)) {
+        location.replace(APP);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>This page was not found.</p>
+  <p><a href="/">Go to FRSH Nearby</a></p>
+</body>
+</html>

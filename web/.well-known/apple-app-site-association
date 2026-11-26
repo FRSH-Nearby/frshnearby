@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.frshnearby.frshnearby"],
+        "components": [{ "/": "/app/farm/*" }]
+      }
+    ]
+  }
+}

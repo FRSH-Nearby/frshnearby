@@ -1407,6 +1407,15 @@ class AppLocalizationsSv extends AppLocalizations {
   String get landingFooterTagline => 'Hitta dina närproducenter';
 
   @override
+  String get landingFooterPrivacy => 'Integritetspolicy';
+
+  @override
+  String get landingFooterTerms => 'Användarvillkor';
+
+  @override
+  String get landingFooterSupport => 'Support';
+
+  @override
   String get landingFooterCopyright => '© 2026 FRSH nearby';
 
   @override

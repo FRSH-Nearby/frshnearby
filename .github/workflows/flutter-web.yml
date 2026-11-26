@@ -37,6 +37,14 @@ jobs:
       - name: Build web
         run: flutter build web --release --base-href /
 
+      - name: Check the app-link files are in the build
+        run: |
+          test -f build/web/.well-known/assetlinks.json
+          test -f build/web/.well-known/apple-app-site-association
+          test -f build/web/404.html
+          test -f build/web/terms.html
+          test -f build/web/app/index.html
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 

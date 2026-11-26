@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.frshnearby.app",
+      "sha256_cert_fingerprints": [
+        "7C:93:4F:3D:EB:48:D3:68:41:46:9C:D1:9E:C1:B8:D8:02:A3:57:1D:76:4C:EA:4F:64:14:E8:67:E2:5A:FA:D3"
+      ]
+    }
+  }
+]

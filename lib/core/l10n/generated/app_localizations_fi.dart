@@ -1412,6 +1412,15 @@ class AppLocalizationsFi extends AppLocalizations {
   String get landingFooterTagline => 'Löydä lähituottajasi';
 
   @override
+  String get landingFooterPrivacy => 'Tietosuojaseloste';
+
+  @override
+  String get landingFooterTerms => 'Käyttöehdot';
+
+  @override
+  String get landingFooterSupport => 'Tuki';
+
+  @override
   String get landingFooterCopyright => '© 2026 FRSH nearby';
 
   @override
