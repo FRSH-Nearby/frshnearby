@@ -39,7 +39,7 @@ class _MarketingHomeScreenState extends ConsumerState<MarketingHomeScreen> {
   EarlyAccessRole _role = EarlyAccessRole.consumer;
   bool _consentAccepted = false;
   bool _submitted = false;
-  String? _lastSection;
+  (String?, Object?)? _lastSection;
 
   void _syncDefaultCountry(Locale locale) {
     final localizedDefault = locale.languageCode == 'fi' ? 'Suomi' : 'Finland';
@@ -92,9 +92,10 @@ class _MarketingHomeScreenState extends ConsumerState<MarketingHomeScreen> {
   @override
   Widget build(BuildContext context) {
     _syncDefaultCountry(Localizations.localeOf(context));
-    final section = GoRouterState.of(context).uri.queryParameters['section'];
-    if (section != _lastSection) {
-      _lastSection = section;
+    final route = GoRouterState.of(context);
+    final section = route.uri.queryParameters['section'];
+    if ((section, route.extra) != _lastSection) {
+      _lastSection = (section, route.extra);
       final target = switch (section) {
         'mission' => _missionKey,
         'application' => _applicationKey,

@@ -14,9 +14,7 @@ class WebsiteShell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    void openSection(String section) {
-      context.go('${AppRoutes.home}?section=$section');
-    }
+    void openSection(String section) => openLandingSection(context, section);
 
     return Scaffold(
       backgroundColor: LandingColors.paper,
