@@ -2764,6 +2764,18 @@ abstract class AppLocalizations {
   /// **'Find food produced near you.'**
   String get landingFooterTagline;
 
+  /// No description provided for @landingFooterExplore.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore'**
+  String get landingFooterExplore;
+
+  /// No description provided for @landingFooterHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Help and legal'**
+  String get landingFooterHelp;
+
   /// No description provided for @landingFooterCopyright.
   ///
   /// In en, this message translates to:

@@ -5,7 +5,7 @@ import 'package:freshfarm/features/marketing/presentation/widgets/landing_footer
 import 'package:go_router/go_router.dart';
 
 void main() {
-  for (final width in [360.0, 1200.0]) {
+  for (final width in [320.0, 360.0, 1200.0]) {
     testWidgets('footer fits a $width pixel viewport', (tester) async {
       tester.view.physicalSize = Size(width, 800);
       tester.view.devicePixelRatio = 1;
@@ -23,6 +23,8 @@ void main() {
       for (final name in ['LinkedIn', 'Instagram', 'Facebook']) {
         expect(find.byTooltip(name), findsOneWidget);
       }
+      expect(find.text('Explore'), findsOneWidget);
+      expect(find.text('Help and legal'), findsOneWidget);
       for (final link in [
         'Mission',
         'How it works',

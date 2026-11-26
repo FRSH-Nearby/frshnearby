@@ -1461,6 +1461,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get landingFooterTagline => 'Find food produced near you.';
 
   @override
+  String get landingFooterExplore => 'Explore';
+
+  @override
+  String get landingFooterHelp => 'Help and legal';
+
+  @override
   String get landingFooterCopyright => '© 2026 FRSH nearby';
 
   @override

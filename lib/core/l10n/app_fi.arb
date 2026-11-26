@@ -449,6 +449,8 @@
   "landingFormConsentLabel": "Hyväksyn, että FRSH nearby Oy:llä on oikeus kerätä, tallentaa, säilyttää ja muutoin käsitellä tällä lomakkeella antamiani henkilötietoja odotuslistan ylläpitämiseksi, yhteydenottoa varten FRSH nearby -sovelluksen julkaisun yhteydessä sekä siihen liittyvien tiedotteiden ja päivitysten toimittamiseksi tietosuojaselosteen mukaisesti.",
   "landingFormThanks": "Kiitos! Olet nyt ennakkokäyttäjälistalla.",
   "landingFooterTagline": "Löydä lähituottajasi",
+  "landingFooterExplore": "Tutustu",
+  "landingFooterHelp": "Tuki ja ehdot",
   "landingFooterCopyright": "© 2026 FRSH nearby",
   "prototypeChooserTitle": "Avaa FRSH Nearby -prototyyppi",
   "prototypeChooserSubtitle": "Valitse puoli, jota haluat kokeilla ensin.",
