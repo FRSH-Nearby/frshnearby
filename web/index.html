@@ -23,10 +23,9 @@
     // their own (this copy of index.html is also the 404 page), so they are
     // forwarded to the web app before anything else loads. A phone that has
     // the app never gets this far: it opens the app straight from the link.
-    // To host the app under /app/ itself later, only APP needs to change;
-    // printed QR codes keep working.
+    // New links go to sylp.app directly; this keeps printed QR codes working.
     (function () {
-      var APP = 'https://frsh-nearby.github.io/frshnearbyapp/';
+      var APP = 'https://sylp.app/';
       var farm = location.pathname.match(/^\/app\/farm\/([^\/?#]+)/);
       if (farm) {
         location.replace(APP + '#/farm/' + farm[1]);

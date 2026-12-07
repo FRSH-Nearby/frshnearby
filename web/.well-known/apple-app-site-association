@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["TEAMID.com.frshnearby.frshnearby"],
+        "appIDs": ["STV2L9W82G.com.frshnearby.frshnearby"],
         "components": [{ "/": "/app/farm/*" }]
       }
     ]
